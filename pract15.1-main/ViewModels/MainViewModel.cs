@@ -122,7 +122,7 @@ namespace Pract15.ViewModels
             }
         }
 
-        public int TotalProductsCount => _products.Count;
+        public int TotalProductsCount => _db.Products.Count();
         public int DisplayedProductsCount => _productsView?.Cast<object>().Count() ?? 0;
 
        

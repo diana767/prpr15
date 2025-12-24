@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\models\\pract15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:models\\pract15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|c:\\users\\st310-02\\desktop\\pract15.1-main\\pract15.1-main\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -11,11 +19,7 @@
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:pages\\managementpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|c:\\users\\st310-02\\desktop\\pract15.1-main\\pract15.1-main\\pages\\simpleeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\pages\\simpleeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:pages\\simpleeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -59,10 +63,6 @@
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:style.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
-      "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -77,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\models\\pract15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|solutionrelative:models\\pract15context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{780E0847-798A-4FFD-BDB1-17065B286467}|Pract15.csproj|C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -139,61 +135,46 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "SimpleEditWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\SimpleEditWindow.xaml.cs",
-              "RelativeDocumentMoniker": "Pages\\SimpleEditWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\SimpleEditWindow.xaml.cs",
-              "RelativeToolTip": "Pages\\SimpleEditWindow.xaml.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-22T03:35:51.391Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\MainPage.xaml",
               "RelativeDocumentMoniker": "Pages\\MainPage.xaml",
               "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\MainPage.xaml",
               "RelativeToolTip": "Pages\\MainPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-21T16:51:33.918Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-21T16:51:33.918Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "MainViewModel.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ViewModels\\MainViewModel.cs",
               "RelativeDocumentMoniker": "ViewModels\\MainViewModel.cs",
               "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ViewModels\\MainViewModel.cs",
               "RelativeToolTip": "ViewModels\\MainViewModel.cs",
-              "ViewState": "AQIAAMcAAAAAAAAAAAAuwNMAAAAMAAAA",
+              "ViewState": "AQIAAHIAAAAAAAAAAAAgwIAAAAAnAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-21T16:43:41.911Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "ManagementPage.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\ManagementPage.xaml",
               "RelativeDocumentMoniker": "Pages\\ManagementPage.xaml",
               "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\ManagementPage.xaml",
               "RelativeToolTip": "Pages\\ManagementPage.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-21T16:53:17.552Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-21T16:53:17.552Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "SimpleEditWindow.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\SimpleEditWindow.xaml",
               "RelativeDocumentMoniker": "Pages\\SimpleEditWindow.xaml",
@@ -204,7 +185,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "ProductEditWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\ProductEditWindow.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\ProductEditWindow.xaml.cs",
@@ -216,7 +197,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "ProductEditWindow.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\ProductEditWindow.xaml",
               "RelativeDocumentMoniker": "Pages\\ProductEditWindow.xaml",
@@ -227,7 +208,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
+              "Title": "Pract15Context.cs",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Pract15Context.cs",
+              "RelativeDocumentMoniker": "Models\\Pract15Context.cs",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Pract15Context.cs",
+              "RelativeToolTip": "Models\\Pract15Context.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T16:39:46.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimpleEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\SimpleEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Pages\\SimpleEditWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\SimpleEditWindow.xaml.cs",
+              "RelativeToolTip": "Pages\\SimpleEditWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T03:35:51.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\MainPage.xaml.cs",
@@ -239,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "ManagementPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\ManagementPage.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\ManagementPage.xaml.cs",
@@ -251,7 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "LoginPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\LoginPage.xaml.cs",
               "RelativeDocumentMoniker": "Pages\\LoginPage.xaml.cs",
@@ -263,7 +269,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "LoginPage.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pages\\LoginPage.xaml",
               "RelativeDocumentMoniker": "Pages\\LoginPage.xaml",
@@ -274,7 +280,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "ProductTag.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\ProductTag.cs",
               "RelativeDocumentMoniker": "Models\\ProductTag.cs",
@@ -286,7 +292,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Brand.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Brand.cs",
               "RelativeDocumentMoniker": "Models\\Brand.cs",
@@ -298,15 +304,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "Style.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Style.xaml",
               "RelativeDocumentMoniker": "Style.xaml",
               "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Style.xaml",
               "RelativeToolTip": "Style.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-21T16:47:16.95Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-21T16:47:16.95Z"
             },
             {
               "$type": "Document",
@@ -319,17 +324,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-21T16:42:20.876Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql",
-              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql",
-              "RelativeDocumentMoniker": "\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql",
-              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql",
-              "RelativeToolTip": "\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u043A\u0440\u0438\u043F\u0442.sql",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-12-23T12:44:45.347Z"
             },
             {
               "$type": "Document",
@@ -370,18 +364,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 19,
-              "Title": "Pract15Context.cs",
-              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Pract15Context.cs",
-              "RelativeDocumentMoniker": "Models\\Pract15Context.cs",
-              "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Pract15Context.cs",
-              "RelativeToolTip": "Models\\Pract15Context.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAYwHQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-21T16:39:46.37Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Models\\Category.cs",
               "RelativeDocumentMoniker": "Models\\Category.cs",
@@ -393,19 +375,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 20,
               "Title": "App.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\App.xaml",
               "RelativeDocumentMoniker": "App.xaml",
               "ToolTip": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\App.xaml",
               "RelativeToolTip": "App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-21T16:47:31.589Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-21T16:47:31.589Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 21,
               "Title": "StockValidationRule.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ValidationRules\\StockValidationRule.cs",
               "RelativeDocumentMoniker": "ValidationRules\\StockValidationRule.cs",
@@ -417,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 22,
               "Title": "RequiredValidationRule.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ValidationRules\\RequiredValidationRule.cs",
               "RelativeDocumentMoniker": "ValidationRules\\RequiredValidationRule.cs",
@@ -429,7 +410,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 23,
               "Title": "RatingValidationRule.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ValidationRules\\RatingValidationRule.cs",
               "RelativeDocumentMoniker": "ValidationRules\\RatingValidationRule.cs",
@@ -441,7 +422,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 24,
               "Title": "PriceValidationRule.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\ValidationRules\\PriceValidationRule.cs",
               "RelativeDocumentMoniker": "ValidationRules\\PriceValidationRule.cs",
@@ -453,7 +434,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 25,
               "Title": "XamlReader.cs",
               "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ee34aec267e065140087abd7fd236fad482e6d3ee1f4162ad1b181c8d9923474\\XamlReader.cs",
@@ -465,7 +446,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 31,
               "Title": "\u0441\u043A\u0440\u0438\u043F\u0442.sql",
               "DocumentMoniker": "C:\\Users\\User\\Desktop\\Pract15\\\u0441\u043A\u0440\u0438\u043F\u0442.sql",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\User\\Desktop\\Pract15\\\u0441\u043A\u0440\u0438\u043F\u0442.sql",
@@ -476,7 +457,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 26,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
@@ -488,7 +469,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 27,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -499,7 +480,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 28,
               "Title": "AssemblyInfo.cs",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\AssemblyInfo.cs",
               "RelativeDocumentMoniker": "AssemblyInfo.cs",
@@ -511,7 +492,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 29,
               "Title": "Pract15.csproj",
               "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\pract15.1-main\\pract15.1-main\\Pract15.csproj",
               "RelativeDocumentMoniker": "Pract15.csproj",
@@ -523,7 +504,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 30,
               "Title": "PropertyPathWorker.cs",
               "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\b8b74ed96cb310e7521b08fc2fd291b3e429a4b509c86c75e9f5ab857cffbff6\\PropertyPathWorker.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\b8b74ed96cb310e7521b08fc2fd291b3e429a4b509c86c75e9f5ab857cffbff6\\PropertyPathWorker.cs",
