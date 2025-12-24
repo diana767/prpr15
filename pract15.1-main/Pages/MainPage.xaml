@@ -1,0 +1,365 @@
+﻿<Page x:Class="Pract15.Pages.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      Title="Магазин электроники"
+      Background="{StaticResource PrimaryBackgroundBrush}">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" 
+                Background="{StaticResource PrimaryBrush}"
+                Padding="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+
+                <TextBlock Grid.Column="0"
+                           Text="Магазин электроники"
+                           Style="{StaticResource PageTitleTextBlock}"
+                           Foreground="White"/>
+
+
+                <StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock Text="{Binding UserRole, Mode=OneWay}"
+                               Foreground="White"
+                               FontSize="14"
+                               VerticalAlignment="Center"
+                               Margin="0,0,20,0"/>
+
+                    <StackPanel Orientation="Horizontal">
+                        <StackPanel.Style>
+                            <Style TargetType="StackPanel">
+                                <Setter Property="Visibility" Value="Collapsed"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding IsManagerMode, Mode=OneWay}" Value="True">
+                                        <Setter Property="Visibility" Value="Visible"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </StackPanel.Style>
+                        <Button Content="Добавить товар"
+                                Style="{StaticResource SecondaryButton}"
+                                Foreground="White"
+                                BorderBrush="White"
+                                Click="AddProduct_Click"
+                                Margin="0,0,10,0"/>
+                        <Button Content="Управление"
+                                Style="{StaticResource SecondaryButton}"
+                                Foreground="White"
+                                BorderBrush="White"
+                                Click="Manage_Click"/>
+                    </StackPanel>
+
+                    <Button Content="Выйти"
+                            Style="{StaticResource SecondaryButton}"
+                            Foreground="White"
+                            BorderBrush="White"
+                            Click="Logout_Click"
+                            Margin="20,0,0,0"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="350"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <materialDesign:Card Grid.Column="0" 
+                                 Background="White"
+                                 Padding="15"
+                                 Margin="0,0,10,0">
+                <ScrollViewer VerticalScrollBarVisibility="Auto" 
+                              HorizontalScrollBarVisibility="Disabled"
+                              MaxHeight="700">
+                    <StackPanel>
+                        <TextBlock Text="Фильтры"
+                                   Style="{StaticResource SectionTitleTextBlock}"/>
+
+                        <TextBlock Text="Поиск"
+                                   Style="{StaticResource LabelTextBlock}"/>
+                        <TextBox Text="{Binding SearchQuery, UpdateSourceTrigger=PropertyChanged}"
+                                 Style="{StaticResource PrimaryTextBox}"
+                                 materialDesign:HintAssist.Hint="Название товара"/>
+
+                        <TextBlock Text="Категория"
+                                   Style="{StaticResource LabelTextBlock}"/>
+                        <ComboBox ItemsSource="{Binding Categories}"
+                                  SelectedValue="{Binding SelectedCategoryId}"
+                                  SelectedValuePath="Id"
+                                  DisplayMemberPath="Name"
+                                  Style="{StaticResource PrimaryComboBox}"
+                                  materialDesign:HintAssist.Hint="Выберите категорию"/>
+                        <TextBlock Text="Бренд"
+                                   Style="{StaticResource LabelTextBlock}"/>
+                        <ComboBox ItemsSource="{Binding Brands}"
+                                  SelectedValue="{Binding SelectedBrandId}"
+                                  SelectedValuePath="Id"
+                                  DisplayMemberPath="Name"
+                                  Style="{StaticResource PrimaryComboBox}"
+                                  materialDesign:HintAssist.Hint="Выберите бренд"/>
+
+                        <TextBlock Text="Цена"
+                                   Style="{StaticResource LabelTextBlock}"/>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBox Text="{Binding PriceFrom}"
+                                     Style="{StaticResource PrimaryTextBox}"
+                                     Width="100"
+                                     Margin="0,0,10,0"
+                                     materialDesign:HintAssist.Hint="От"/>
+                            <TextBox Text="{Binding PriceTo}"
+                                     Style="{StaticResource PrimaryTextBox}"
+                                     Width="100"
+                                     materialDesign:HintAssist.Hint="До"/>
+                        </StackPanel>
+
+                        <TextBlock Text="Сортировка"
+                                   Style="{StaticResource LabelTextBlock}"
+                                   Margin="0,20,0,0"/>
+
+                        <StackPanel>
+                            <Button Content="По названию (А-Я)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByNameAsc_Click"
+                                    Margin="0,0,0,5"/>
+                            <Button Content="По названию (Я-А)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByNameDesc_Click"
+                                    Margin="0,0,0,5"/>
+                            <Button Content="По цене (возр.)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByPriceAsc_Click"
+                                    Margin="0,0,0,5"/>
+                            <Button Content="По цене (убыв.)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByPriceDesc_Click"
+                                    Margin="0,0,0,5"/>
+                            <Button Content="По остатку (возр.)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByStockAsc_Click"
+                                    Margin="0,0,0,5"/>
+                            <Button Content="По остатку (убыв.)"
+                                    Style="{StaticResource SecondaryButton}"
+                                    Click="SortByStockDesc_Click"
+                                    Margin="0,0,0,5"/>
+                        </StackPanel>
+
+                        <Button Content="Сбросить фильтры"
+                                Style="{StaticResource PrimaryButton}"
+                                Click="ResetFilters_Click"
+                                Margin="0,20,0,10"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </materialDesign:Card>
+            <materialDesign:Card Grid.Column="1" 
+                                 Background="White"
+                                 Padding="15">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0" Orientation="Horizontal">
+                        <TextBlock Text="Товары"
+                                   Style="{StaticResource SectionTitleTextBlock}"/>
+
+                        <TextBlock FontSize="14"
+                                   Foreground="{StaticResource SecondaryTextBrush}"
+                                   Margin="20,0,0,0"
+                                   VerticalAlignment="Center">
+                            <Run Text="Показано:"/>
+                            <Run Text="{Binding DisplayedProductsCount, Mode=OneWay}" FontWeight="Bold"/>
+                            <Run Text="из"/>
+                            <Run Text="{Binding TotalProductsCount, Mode=OneWay}" FontWeight="Bold"/>
+                        </TextBlock>
+                    </StackPanel>
+
+                    <ScrollViewer Grid.Row="1" 
+                                  VerticalScrollBarVisibility="Auto"
+                                  HorizontalScrollBarVisibility="Disabled">
+                        <Border MaxWidth="1000">
+                            <ItemsControl ItemsSource="{Binding ProductsView}"
+                                          Margin="0,10,0,0">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel Orientation="Vertical"/>
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <materialDesign:Card Margin="0,0,0,12" 
+                                                             Padding="16"
+                                                             Width="Auto"
+                                                             Height="Auto"
+                                                             MaxWidth="900">
+                                            <materialDesign:Card.Style>
+                                                <Style TargetType="materialDesign:Card">
+                                                    <Setter Property="Cursor" Value="Hand"/>
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="0">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="1">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="2">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="3">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="4">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="5">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="6">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="7">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="8">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                        <DataTrigger Binding="{Binding Stock}" Value="9">
+                                                            <Setter Property="BorderBrush" Value="{StaticResource WarningBorderBrush}"/>
+                                                            <Setter Property="BorderThickness" Value="2"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </materialDesign:Card.Style>
+
+                                            <Grid>
+                                                <Grid.ColumnDefinitions>
+                                                    <ColumnDefinition Width="*"/>
+                                                    <ColumnDefinition Width="Auto"/>
+                                                </Grid.ColumnDefinitions>
+
+                                                <Grid.RowDefinitions>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                    <RowDefinition Height="Auto"/>
+                                                </Grid.RowDefinitions>
+
+                                                <TextBlock Grid.Row="0"
+                                                           Grid.Column="0"
+                                                           Text="{Binding Name}"
+                                                           FontSize="18"
+                                                           FontWeight="Bold"
+                                                           Foreground="{StaticResource PrimaryTextBrush}"
+                                                           TextTrimming="CharacterEllipsis"
+                                                           VerticalAlignment="Top"/>
+
+                                                <TextBlock Grid.Row="0"
+                                                           Grid.Column="1"
+                                                           Text="{Binding Price, StringFormat='{}{0:C}'}"
+                                                           FontSize="18"
+                                                           FontWeight="Bold"
+                                                           Foreground="{StaticResource PrimaryBrush}"
+                                                           VerticalAlignment="Top"
+                                                           HorizontalAlignment="Right"/>
+
+                                                <StackPanel Grid.Row="1"
+                                                            Grid.Column="0"
+                                                            Orientation="Horizontal"
+                                                            Margin="0,4,0,0">
+                                                    <TextBlock Text=" ★"
+                                                               FontSize="12"
+                                                               Foreground="{StaticResource SecondaryBrush}"/>   
+                                                    <TextBlock Text="{Binding Rating, StringFormat='{}{0:F1}'}"
+                                                               FontSize="12"
+                                                               Foreground="{StaticResource SecondaryBrush}"
+                                                               FontWeight="Medium"/>
+                                                    
+                                                </StackPanel>
+
+                                                <TextBlock Grid.Row="2"
+                                                           Grid.Column="0"
+                                                           Text="{Binding Category.Name}"
+                                                           FontSize="12"
+                                                           Foreground="{StaticResource SecondaryTextBrush}"
+                                                           FontStyle="Italic"
+                                                           Margin="0,8,0,0"/>
+
+                                                <TextBlock Grid.Row="3"
+                                                           Grid.Column="0"
+                                                           Grid.ColumnSpan="2"
+                                                           Text="{Binding Description}"
+                                                           FontSize="13"
+                                                           Foreground="{StaticResource PrimaryTextBrush}"
+                                                           TextWrapping="Wrap"
+                                                           Margin="0,12,0,0"/>
+
+                                                <Border Grid.Row="3"
+                                                        Grid.Column="1"
+                                                        Background="{StaticResource PrimaryHueLightBrush}"
+                                                        CornerRadius="4"
+                                                        Padding="8,4"
+                                                        VerticalAlignment="Top"
+                                                        HorizontalAlignment="Right"
+                                                        Margin="0,12,0,0">
+                                                    <TextBlock Text="{Binding Stock, StringFormat='Остаток: {0}'}"
+                                                               FontSize="11"
+                                                               FontWeight="Bold"
+                                                               Foreground="White"/>
+                                                </Border>
+
+                                                <WrapPanel Grid.Row="4"
+                                                           Grid.Column="0"
+                                                           Margin="0,15,0,0">
+                                                    <ItemsControl ItemsSource="{Binding ProductTags}">
+                                                        <ItemsControl.ItemsPanel>
+                                                            <ItemsPanelTemplate>
+                                                                <WrapPanel Orientation="Horizontal"/>
+                                                            </ItemsPanelTemplate>
+                                                        </ItemsControl.ItemsPanel>
+                                                        <ItemsControl.ItemTemplate>
+                                                            <DataTemplate>
+                                                                <TextBlock Margin="0,0,6,0">
+                                                                    <Run Text="#"
+                                                                          Foreground="{StaticResource PrimaryHueLightBrush}"
+                                                                          FontWeight="Bold"/>
+                                                                    <Run Text="{Binding Tag.Name}"
+                                                                          Foreground="{StaticResource PrimaryHueLightBrush}"
+                                                                          FontWeight="Medium"/>
+                                                                </TextBlock>
+                                                            </DataTemplate>
+                                                        </ItemsControl.ItemTemplate>
+                                                    </ItemsControl>
+                                                </WrapPanel>
+                                            </Grid>
+                                        </materialDesign:Card>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </Border>
+                    </ScrollViewer>
+                </Grid>
+            </materialDesign:Card>
+        </Grid>
+    </Grid>
+</Page>

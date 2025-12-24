@@ -1,0 +1,176 @@
+﻿<Window x:Class="Pract15.Windows.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:validators="clr-namespace:Pract15.ValidationRules"
+        Title="Добавление товара"
+        Width="450"
+        Height="650"
+        WindowStartupLocation="CenterOwner"
+        Background="{StaticResource PrimaryBackgroundBrush}">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Добавление товара"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Foreground="{StaticResource PrimaryTextBrush}"
+                   Margin="0,0,0,20"/>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Название товара*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <TextBox x:Name="NameTextBox"
+                         Style="{StaticResource PrimaryTextBox}"
+                         MaxLength="255"
+                         materialDesign:HintAssist.Hint="Введите название">
+                    <TextBox.Text>
+                        <Binding Path="ProductName" 
+                                 UpdateSourceTrigger="PropertyChanged"
+                                 Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:RequiredValidationRule/>
+                                <validators:MinLengthValidationRule MinLength="3"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Описание товара*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <TextBox x:Name="DescriptionTextBox"
+                         Style="{StaticResource PrimaryTextBox}"
+                         AcceptsReturn="True"
+                         Height="80"
+                         TextWrapping="Wrap"
+                         MaxLength="1000"
+                         materialDesign:HintAssist.Hint="Введите описание">
+                    <TextBox.Text>
+                        <Binding Path="ProductDescription" 
+                                 UpdateSourceTrigger="PropertyChanged"
+                                 Mode="TwoWay">
+                            <Binding.ValidationRules>
+                                <validators:RequiredValidationRule/>
+                                <validators:MinLengthValidationRule MinLength="10"/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Цена*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <TextBox x:Name="PriceTextBox"
+                         Style="{StaticResource PrimaryTextBox}"
+                         materialDesign:HintAssist.Hint="0.00">
+                    <TextBox.Text>
+                        <Binding Path="ProductPrice" 
+                                 UpdateSourceTrigger="PropertyChanged"
+                                 Mode="TwoWay"
+                                 StringFormat="F2">
+                            <Binding.ValidationRules>
+                                <validators:PriceValidationRule/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Остаток на складе*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <TextBox x:Name="StockTextBox"
+                         Style="{StaticResource PrimaryTextBox}"
+                         materialDesign:HintAssist.Hint="0">
+                    <TextBox.Text>
+                        <Binding Path="ProductStock" 
+                                 UpdateSourceTrigger="PropertyChanged"
+                                 Mode="TwoWay"
+                                 StringFormat="N0">
+                            <Binding.ValidationRules>
+                                <validators:StockValidationRule/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Рейтинг"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <TextBox x:Name="RatingTextBox"
+                         Style="{StaticResource PrimaryTextBox}"
+                         materialDesign:HintAssist.Hint="0.0 (от 0 до 5)">
+                    <TextBox.Text>
+                        <Binding Path="ProductRating" 
+                                 UpdateSourceTrigger="PropertyChanged"
+                                 Mode="TwoWay"
+                                 StringFormat="F1">
+                            <Binding.ValidationRules>
+                                <validators:RatingValidationRule/>
+                            </Binding.ValidationRules>
+                        </Binding>
+                    </TextBox.Text>
+                </TextBox>
+
+                <TextBlock Text="Категория*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <ComboBox x:Name="CategoryComboBox"
+                          ItemsSource="{Binding Categories}"
+                          SelectedValue="{Binding SelectedCategoryId, Mode=TwoWay}"
+                          SelectedValuePath="Id"
+                          Style="{StaticResource PrimaryComboBox}"
+                          DisplayMemberPath="Name"
+                          materialDesign:HintAssist.Hint="Выберите категорию"
+                          Margin="0,0,0,20"/>
+                
+                <TextBlock Text="Бренд*"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <ComboBox x:Name="BrandComboBox"
+                          ItemsSource="{Binding Brands}"
+                          SelectedValue="{Binding SelectedBrandId, Mode=TwoWay}"
+                          SelectedValuePath="Id"
+                          Style="{StaticResource PrimaryComboBox}"
+                          DisplayMemberPath="Name"
+                          materialDesign:HintAssist.Hint="Выберите бренд"
+                          Margin="0,0,0,20"/>
+
+                <TextBlock Text="Теги"
+                           Style="{StaticResource LabelTextBlock}"/>
+                <ListBox x:Name="TagsListBox"
+                         ItemsSource="{Binding Tags}"
+                         SelectionMode="Multiple"
+                         Margin="0,0,0,20"
+                         Height="100"
+                         Background="{StaticResource InputBackgroundBrush}"
+                         BorderBrush="{StaticResource BorderBrush}"
+                         BorderThickness="1">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <CheckBox Content="{Binding Name}"
+                                      IsChecked="{Binding IsSelected, Mode=TwoWay}"
+                                      Margin="5,2"/>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </StackPanel>
+        </ScrollViewer>
+
+        <StackPanel Grid.Row="2" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Right"
+                    Margin="0,20,0,0">
+            <Button Content="Отмена"
+                    Style="{StaticResource SecondaryButton}"
+                    Click="Cancel_Click"
+                    Margin="0,0,10,0"
+                    Width="100"/>
+            <Button Content="Сохранить"
+                    Style="{StaticResource PrimaryButton}"
+                    Click="Save_Click"
+                    Width="100"/>
+        </StackPanel>
+    </Grid>
+</Window>
